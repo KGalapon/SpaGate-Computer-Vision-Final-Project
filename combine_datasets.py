@@ -1,3 +1,6 @@
+
+#FULLY VIBECODED 
+
 """Add the resized XWOD images to fog_416, so the result has the same structure as fog_416.
 
 Run from the project folder (after resize_xwod.py):

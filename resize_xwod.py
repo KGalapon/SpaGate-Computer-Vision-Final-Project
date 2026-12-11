@@ -1,3 +1,6 @@
+
+#FULLY VIBECODED 
+
 """Letterbox every XWOD image to 416 x 416, adjust the YOLO labels, keep only your 5 classes,
 and merge the training and validation sets into one training set.
 

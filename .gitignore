@@ -11,3 +11,7 @@ datasets/combined_dataset
 # Large Model Weights & Incomplete Downloads (Recommended)
 *.pt
 *.part
+
+#downloaded resuts
+downloaded_results/
+run_gdip_results2/
